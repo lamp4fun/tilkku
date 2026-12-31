@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tilkku: fill in the map of Finland</title>
+  <meta name="description" content="Tilkku is an iPhone app that fills in a map of Finland as you visit its 308 municipalities.">
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <style>
+    :root { color-scheme: light dark; --back: #f4f6f3; --text: #14211c; --quiet: #4c5953; --line: #dde5de; --link: #1f6b52; }
+    @media (prefers-color-scheme: dark) { :root { --back: #0e1512; --text: #eef4f0; --quiet: #aebbb4; --line: #334039; --link: #58c095; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--back); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+    main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; overflow-wrap: anywhere; }
+    a { color: var(--link); text-underline-offset: .15em; }
+    a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+    .muted { color: var(--quiet); }
+    footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+    footer a { display: inline-block; padding: .6rem 0; margin-right: 1.5rem; }
+    footer .muted a { display: inline; margin: 0; padding: 0; }
+    header { text-align: center; }
+    header img { width: 6rem; height: 6rem; border-radius: 1.35rem; border: 1px solid var(--line); }
+    h1 { font-size: 2.4rem; line-height: 1.15; margin: .8rem 0 .4rem; }
+    h2 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 .3rem; }
+    p { margin: 0 0 .8rem; }
+    .lead { font-size: 1.2rem; max-width: 34rem; margin: 0 auto .6rem; }
+    .screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2.2rem 0 2.5rem; }
+    .screens img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 1.6rem; }
+    .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.4rem 2.5rem; }
+    @media (max-width: 34rem) { .screens { gap: .5rem; } .screens img { border-radius: .8rem; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="images/icon.png" alt="" width="256" height="256">
+    <h1>Tilkku</h1>
+    <p class="lead">Fill in the map of Finland as you visit its 308 municipalities.</p>
+    <p class="muted">For iPhone with iOS 26 or later. In development, not in the App Store yet.</p>
+  </header>
+
+  <div class="screens">
+    <img src="images/map.jpg" width="603" height="1311" alt="Map of Finland with 92 of 308 municipalities filled in">
+    <img src="images/check-in.jpg" width="603" height="1311" alt="Check-in done in Kajaani, with a streak of 12 days">
+    <img src="images/achievements.jpg" width="603" height="1311" alt="The next achievements, the streak and the groups of achievements">
+  </div>
+
+  <div class="points">
+    <section>
+      <h2>Start with your old photos</h2>
+      <p>Tilkku finds the municipalities where your photos were taken. You check the list before anything is saved.</p>
+    </section>
+    <section>
+      <h2>Mark the rest yourself</h2>
+      <p>Add a visit with or without a date, and say if you walked or cycled.</p>
+    </section>
+    <section>
+      <h2>Check in every day</h2>
+      <p>Keep your streak going in a new municipality, or in one you already have.</p>
+    </section>
+    <section>
+      <h2>Achievements</h2>
+      <p>For your first municipality, a whole region, a week of check-ins, a visit on New Year’s Day and much more.</p>
+    </section>
+    <section>
+      <h2>Private</h2>
+      <p>No account and no analytics. Your visits stay on your phone.</p>
+    </section>
+    <section>
+      <h2>Pay once, or not at all</h2>
+      <p>The first municipalities are free. One payment opens the whole country, with no subscription.</p>
+    </section>
+  </div>
+
+  <footer>
+    <a href="support/">Support</a><a href="privacy/">Privacy policy</a>
+    <p><a href="fi/" lang="fi" hreflang="fi">Suomi</a><a href="sv/" lang="sv" hreflang="sv">Svenska</a></p>
+    <p class="muted">The visits in the pictures are made up. Maps: Contains data from the National Land Survey of Finland Division into administrative areas 1:100 000, 01/2026; Municipality-based statistical units 2026 and Paavo postal code areas 2026, Statistics Finland. Licence: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The boundaries have been simplified.</p>
+    <p class="muted">© 2026 Tero Lampiluoto. All rights reserved.</p>
+  </footer>
+</main>
+</body>
+</html>
