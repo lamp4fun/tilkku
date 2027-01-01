@@ -26,7 +26,8 @@
     .lead { font-size: 1.2rem; max-width: 34rem; margin: 0 auto .6rem; }
     .screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2.2rem 0 2.5rem; }
     .screens img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 1.6rem; }
-    .points { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.4rem 2.5rem; }
+    .points { columns: 17rem 2; column-gap: 2.5rem; }
+    .points section { break-inside: avoid; padding-bottom: .6rem; }
     @media (max-width: 34rem) { .screens { gap: .5rem; } .screens img { border-radius: .8rem; } }
   </style>
 </head>
@@ -72,7 +73,7 @@
     </section>
     <section>
       <h2>Betala en gång eller inte alls</h2>
-      <p>De första kommunerna är gratis. En enda betalning öppnar hela landet, utan abonnemang.</p>
+      <p>De första kommunerna är gratis. En enda betalning öppnar hela landet, utan abonnemang. Extrafunktioner kan senare säljas separat.</p>
     </section>
   </div>
 
